@@ -1,0 +1,8 @@
+2026-06-30 10:58:22,441 - INFO - Starting user data validation.
+2026-06-30 10:58:22,473 - INFO - Validation complete. Issues found: 0
+2026-06-30 11:00:00,507 - INFO - Starting database load process.
+2026-06-30 11:00:00,532 - INFO - Database load complete. Loaded 30 users.
+2026-06-30 11:03:50,550 - INFO - Starting user data validation.
+2026-06-30 11:03:50,604 - INFO - Validation complete. Issues found: 0
+2026-06-30 11:03:51,859 - INFO - Starting database load process.
+2026-06-30 11:03:51,878 - INFO - Database load complete. Loaded 30 users.

@@ -1,0 +1,7 @@
+{
+    "api_url": "https://dummyjson.com/users",
+    "report_folder": "reports",
+    "log_folder": "logs",
+    "database": "database/users.db",
+    "timeout": 10
+}
